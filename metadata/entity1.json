@@ -1,0 +1,10 @@
+{
+  "id": "T1",
+  "source_system": "POS",
+  "entity_name": "transactions",
+  "terminal_id": "TERM001",
+  "is_active": true,
+  "ingestion": {
+    "msk_topic": "txn_topic"
+  }
+}
